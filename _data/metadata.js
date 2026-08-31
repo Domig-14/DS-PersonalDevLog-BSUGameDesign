@@ -1,11 +1,11 @@
 export default {
-	title: "Eleventy Base Blog v9",
-	url: "https://example.com/",
+	title: "Dominick Smith - Game Design Dev Log",
+	url: "https://domsdevlog.com/",
 	language: "en",
-	description: "I am writing about my experiences as a naval navel-gazer.",
+	description: "This is a log of my journey through game design, as well as developing a game at Ball State University",
 	author: {
-		name: "Your Name Here",
-		email: "youremailaddress@example.com",
-		url: "https://example.com/about-me/"
+		name: "Dominick Smith",
+		email: "dominickssmith0903@gmail.com",
+		url: "https://domsdevlog.com/about-me/"
 	}
 }
